@@ -34,12 +34,12 @@
     <PackageReference Include="CommandLineSwitchParser" Version="1.1.0" />
     <PackageReference Include="BlazorWasmPreRendering.Build" Version="11.0.0" />
     <PackageReference Include="PublishSPAforGitHubPages.Build" Version="3.0.3" />
-    <PackageReference Include="Microsoft.TypeScript.MSBuild" Version="5.9.3">
+    <PackageReference Include="Microsoft.TypeScript.MSBuild" Version="7.0.1">
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers</IncludeAssets>
     </PackageReference>
     <PackageReference Include="Toolbelt.AnsiEscCode.Colorize" Version="1.0.0" />
-    <PackageReference Include="Toolbelt.Blazor.HotKeys2" Version="6.2.1" />
+    <PackageReference Include="Toolbelt.Blazor.HotKeys2" Version="6.3.0" />
     <PackageReference Include="Toolbelt.Blazor.PWA.Updater" Version="3.2.0" />
     <PackageReference Include="Toolbelt.Blazor.WebAssembly.ExtensibleGateway" Version="11.0.1" PrivateAssets="all" />
     <PackageReference Include="Toolbelt.Blazor.WebAssembly.ExtensibleGateway.ImportMapExtension" Version="11.0.1">
